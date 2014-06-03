@@ -20,6 +20,8 @@ $my-layout: default-layout((width: 60em, columns: 10, gutter: 3em));
 @include placeholders;
 ```
 
+***
+
 **layout($map)**
 
 Create a new layout.
@@ -44,6 +46,7 @@ $larger: layout((columns: 6));
 ## Availables mixins
 
 **placeholders()**
+
 Create all the placeholders needed for using extend based mixins.
 
 ```sass
@@ -52,7 +55,6 @@ Create all the placeholders needed for using extend based mixins.
 // We need to include placeholders once, because all your grid related CSS will go here
 @include placeholders;
 ```
-
 
 **breakpoint($query: 'screen', $layout: $wff, $placeholders: true)**
 
@@ -78,11 +80,9 @@ $larger: layout((columns: 6));
 }
 ```
 
-
 **container($position: center)**
 
 Create a container.
-
 - $position: left / center / right
 
 ```sass
@@ -95,11 +95,9 @@ Create a container.
 }
 ```
 
-
 **column($size: 1, $position: false)**
 
 Create a column. Must-be wrapped in a div (row).
-
 - $size: unitless number
 - $position: false / shift number / last
 
@@ -125,11 +123,9 @@ Create a column. Must-be wrapped in a div (row).
 }
 ```
 
-
 **span($size: 1, $position: false)**
 
 Create a column (a column withour gutters). Must-be wrapped in a div (row).
-
 - $size: unitless number
 - $position: false / shift number / last
 
@@ -155,11 +151,9 @@ Create a column (a column withour gutters). Must-be wrapped in a div (row).
 }
 ```
 
-
 **column-gallery($size: 1, $unset: 0)**
 
 Create a columns based gallery.
-
 - $size: unitless number
 - $unset: unitless number
 
@@ -177,11 +171,9 @@ Create a columns based gallery.
 }
 ```
 
-
 **span-gallery($size: 1, $unset: 0)**
 
 Create a spans based gallery.
-
 - $size: unitless number
 - $unset: unitless number
 
@@ -198,7 +190,6 @@ Create a spans based gallery.
     @include span-gallery;
 }
 ```
-
 
 **clearfix()**
 
@@ -217,7 +208,6 @@ A basic clearfix to reset your floats.
     @include clearfix;
 }
 ```
-
 
 **debug($position: center)**
 
