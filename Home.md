@@ -24,7 +24,7 @@ $my-layout: default-layout((width: 60em, columns: 10, gutter: 3em));
 
 Create a new layout.
 
-Same paramaters as default-layout($map).
+- Same paramaters as default-layout($map).
 
 ```sass
 @import "scss/wff";
