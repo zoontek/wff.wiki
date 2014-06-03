@@ -20,6 +20,7 @@ $my-layout: default-layout((width: 60em, columns: 10, gutter: 3em));
 @include placeholders;
 ```
 
+
 **layout($map)**
 
 Create a new layout.
@@ -42,6 +43,7 @@ $larger: layout((columns: 6));
 }
 ```
 
+
 ## Availables mixins
 
 **placeholders()**
@@ -54,6 +56,7 @@ Create all the placeholders needed for using extend based mixins.
 // We need to include placeholders once, because all your grid related CSS will go here
 @include placeholders;
 ```
+
 
 **breakpoint($query: 'screen', $layout: $wff, $placeholders: true)**
 
@@ -79,6 +82,7 @@ $larger: layout((columns: 6));
 }
 ```
 
+
 **container($position: center)**
 
 Create a container.
@@ -94,6 +98,7 @@ Create a container.
     @include container(left);
 }
 ```
+
 
 **column($size: 1, $position: false)**
 
@@ -124,6 +129,7 @@ Create a column. Must-be wrapped in a div (row).
 }
 ```
 
+
 **span($size: 1, $position: false)**
 
 Create a column (a column withour gutters). Must-be wrapped in a div (row).
@@ -153,6 +159,7 @@ Create a column (a column withour gutters). Must-be wrapped in a div (row).
 }
 ```
 
+
 **column-gallery($size: 1, $unset: 0)**
 
 Create a columns based gallery.
@@ -173,6 +180,7 @@ Create a columns based gallery.
     @include column-gallery;
 }
 ```
+
 
 **span-gallery($size: 1, $unset: 0)**
 
@@ -195,6 +203,7 @@ Create a spans based gallery.
 }
 ```
 
+
 **clearfix()**
 
 A basic clearfix to reset your floats.
@@ -213,9 +222,11 @@ A basic clearfix to reset your floats.
 }
 ```
 
-**debug()**
 
-Display a linear-gradient based debug grid. not very precise
+**debug($position: center)**
+
+Display a linear-gradient based debug grid. Not very precise.
+- $position: left / center / right
 
 ```sass
 @import "scss/wff";
