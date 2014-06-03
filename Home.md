@@ -4,11 +4,11 @@
 
 Override the default internal layout.
 You can set a lot of paramater, like:
-- **math** (fluid or static - convert to %, or conserve the unit)
-- **width** (in px, em… - width of the container)
-- **columns** (a unitless number - the number of columns)
-- **gutter** (a number, with same unit as width - size of a gutter)
-- **external** (boolean - if fluid, this add fake external gutters on the container)
+- math (fluid or static - convert to %, or conserve the unit)
+- width (in px, em… - width of the container)
+- columns (a unitless number - the number of columns)
+- gutter (a number, with same unit as width - size of a gutter)
+- external (boolean - if fluid, this add fake external gutters on the container)
 
 ```sass
 @import "scss/wff";
