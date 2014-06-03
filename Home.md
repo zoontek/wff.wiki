@@ -1,6 +1,6 @@
 ## Availables functions
 
-**default-layout($map)**
+### default-layout($map)
 
 Override the default internal layout.
 You can set a lot of paramater, like:
