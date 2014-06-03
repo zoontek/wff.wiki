@@ -46,6 +46,8 @@ $larger: layout((columns: 6));
 
 **placeholders()**
 
+Create all the placeholders needed for using extend based mixins.
+
 ```sass
 @import "scss/wff";
 
@@ -54,6 +56,8 @@ $larger: layout((columns: 6));
 ```
 
 **breakpoint($query: 'screen', $layout: $wff, $placeholders: true)**
+
+Create a media breakpoint, with maybe a custom layout.
 
 - $query: string - your media query
 - $layout: chosen layout for this breakpoint
@@ -77,6 +81,8 @@ $larger: layout((columns: 6));
 
 **container($position: center)**
 
+Create a container.
+
 - $position: left / center / right
 
 ```sass
@@ -90,6 +96,8 @@ $larger: layout((columns: 6));
 ```
 
 **column($size: 1, $position: false)**
+
+Create a column. Must-be wrapped in a div (row).
 
 - $size: unitless number
 - $position: false / shift number / last
@@ -118,6 +126,8 @@ $larger: layout((columns: 6));
 
 **span($size: 1, $position: false)**
 
+Create a column (a column withour gutters). Must-be wrapped in a div (row).
+
 - $size: unitless number
 - $position: false / shift number / last
 
@@ -145,6 +155,8 @@ $larger: layout((columns: 6));
 
 **column-gallery($size: 1, $unset: 0)**
 
+Create a columns based gallery.
+
 - $size: unitless number
 - $unset: unitless number
 
@@ -164,6 +176,8 @@ $larger: layout((columns: 6));
 
 **span-gallery($size: 1, $unset: 0)**
 
+Create a spans based gallery.
+
 - $size: unitless number
 - $unset: unitless number
 
@@ -182,6 +196,8 @@ $larger: layout((columns: 6));
 ```
 
 **clearfix()**
+
+A basic clearfix to reset your floats.
 
 ```sass
 @import "scss/wff";
