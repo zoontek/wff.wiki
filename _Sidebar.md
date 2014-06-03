@@ -1,3 +1,3 @@
 ### Requirements
 
-Sass 3.3+
+- Sass 3.3+
