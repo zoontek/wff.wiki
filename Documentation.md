@@ -1,11 +1,3 @@
-## WFF (Waiting For Flexbox)
-
-WFF is an old-fashioned grid system built with Sass, the child of "old-school" css grids and new semantic ones. Based on a massive @extend logic, it has been designed to have a small footprint on relatively large projects.
-
-## Requirements
-
-- Sass 3.3+
-
 ## Availables functions
 
 **default-layout($map)**
