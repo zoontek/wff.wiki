@@ -22,7 +22,7 @@ $my-layout: default-layout((width: 60em, columns: 10, gutter: 3em));
 
 ***
 
-**layout($map)**
+### layout($map)
 
 Create a new layout.
 - Same paramaters as default-layout($map).
@@ -45,7 +45,7 @@ $larger: layout((columns: 6));
 
 ## Availables mixins
 
-**placeholders()**
+### placeholders()
 
 Create all the placeholders needed for using extend based mixins.
 
@@ -56,7 +56,7 @@ Create all the placeholders needed for using extend based mixins.
 @include placeholders;
 ```
 
-**breakpoint($query: 'screen', $layout: $wff, $placeholders: true)**
+### breakpoint($query: 'screen', $layout: $wff, $placeholders: true)
 
 Create a media breakpoint, with maybe a custom layout.
 
@@ -80,7 +80,7 @@ $larger: layout((columns: 6));
 }
 ```
 
-**container($position: center)**
+### container($position: center)
 
 Create a container.
 - $position: left / center / right
@@ -95,7 +95,7 @@ Create a container.
 }
 ```
 
-**column($size: 1, $position: false)**
+### column($size: 1, $position: false)
 
 Create a column. Must-be wrapped in a div (row).
 - $size: unitless number
@@ -123,7 +123,7 @@ Create a column. Must-be wrapped in a div (row).
 }
 ```
 
-**span($size: 1, $position: false)**
+### span($size: 1, $position: false)
 
 Create a column (a column withour gutters). Must-be wrapped in a div (row).
 - $size: unitless number
@@ -151,7 +151,7 @@ Create a column (a column withour gutters). Must-be wrapped in a div (row).
 }
 ```
 
-**column-gallery($size: 1, $unset: 0)**
+### column-gallery($size: 1, $unset: 0)
 
 Create a columns based gallery.
 - $size: unitless number
@@ -171,7 +171,7 @@ Create a columns based gallery.
 }
 ```
 
-**span-gallery($size: 1, $unset: 0)**
+### span-gallery($size: 1, $unset: 0)
 
 Create a spans based gallery.
 - $size: unitless number
@@ -191,7 +191,7 @@ Create a spans based gallery.
 }
 ```
 
-**clearfix()**
+### clearfix()
 
 A basic clearfix to reset your floats.
 
@@ -209,7 +209,9 @@ A basic clearfix to reset your floats.
 }
 ```
 
-**debug($position: center)**
+***
+
+### debug($position: center)
 
 Display a linear-gradient based debug grid. Not very precise.
 - $position: left / center / right
