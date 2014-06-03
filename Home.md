@@ -20,11 +20,9 @@ $my-layout: default-layout((width: 60em, columns: 10, gutter: 3em));
 @include placeholders;
 ```
 
-
 **layout($map)**
 
 Create a new layout.
-
 - Same paramaters as default-layout($map).
 
 ```sass
@@ -43,11 +41,9 @@ $larger: layout((columns: 6));
 }
 ```
 
-
 ## Availables mixins
 
 **placeholders()**
-
 Create all the placeholders needed for using extend based mixins.
 
 ```sass
