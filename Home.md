@@ -56,6 +56,8 @@ Create all the placeholders needed for using extend based mixins.
 @include placeholders;
 ```
 
+***
+
 ### breakpoint($query: 'screen', $layout: $wff, $placeholders: true)
 
 Create a media breakpoint, with maybe a custom layout.
@@ -80,6 +82,8 @@ $larger: layout((columns: 6));
 }
 ```
 
+***
+
 ### container($position: center)
 
 Create a container.
@@ -94,6 +98,8 @@ Create a container.
     @include container(left);
 }
 ```
+
+***
 
 ### column($size: 1, $position: false)
 
@@ -123,6 +129,8 @@ Create a column. Must-be wrapped in a div (row).
 }
 ```
 
+***
+
 ### span($size: 1, $position: false)
 
 Create a column (a column withour gutters). Must-be wrapped in a div (row).
@@ -151,6 +159,8 @@ Create a column (a column withour gutters). Must-be wrapped in a div (row).
 }
 ```
 
+***
+
 ### column-gallery($size: 1, $unset: 0)
 
 Create a columns based gallery.
@@ -171,6 +181,8 @@ Create a columns based gallery.
 }
 ```
 
+***
+
 ### span-gallery($size: 1, $unset: 0)
 
 Create a spans based gallery.
@@ -190,6 +202,8 @@ Create a spans based gallery.
     @include span-gallery;
 }
 ```
+
+***
 
 ### clearfix()
 
