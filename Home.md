@@ -4,11 +4,11 @@
 
 Override the default internal layout.
 You can set a lot of paramater, like:
-- math (fluid or static - convert to %, or conserve the unit)
-- width (in px, em… - width of the container)
-- columns (a unitless number - the number of columns)
-- gutter (a number, with same unit as width - size of a gutter)
-- external (boolean - if fluid, this add fake external gutters on the container)
+- math (**fluid** or **static** - convert to %, or conserve the unit)
+- width (**number** in px, em… - width of the container)
+- columns (**unitless number** - the number of columns)
+- gutter (**number**, with same unit as width - size of a gutter)
+- external (**boolean** - if math=fluid, this add fake external gutters on the container)
 
 ```sass
 @import "scss/wff";
@@ -31,15 +31,15 @@ Create a new layout.
 @import "scss/wff";
 
 // Override the default internal layout
-$my-layout: default-layout((columns: 10));
-$larger: layout((columns: 6));
+$my-layout: default-layout((columns: 8));
+$larger: layout((columns: 12));
 
 @include placeholders;
 
-// Here we have 10 columns
+// Here we have 8 columns
 
 @breakpoint('screen and (min-width: 64em)', $larger) {
-    // Here we have 6 columns
+    // Here we have 12 columns
 }
 ```
 
