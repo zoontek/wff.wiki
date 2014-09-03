@@ -62,9 +62,9 @@ Create all the placeholders needed for using extend based mixins.
 
 Create a media breakpoint, with maybe a custom layout.
 
-- $query: string - your media query
-- $layout: chosen layout for this breakpoint
-- $placeholders: if false, placeholders will not be added automatically
+- $query: **string** - your media query
+- $layout: chosen **layout** for this breakpoint
+- $placeholders: **boolean** - if false, placeholders will not be added automatically
 
 ```sass
 @import "scss/wff";
