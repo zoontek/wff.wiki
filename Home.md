@@ -38,7 +38,7 @@ $larger: layout((columns: 12));
 
 // Here we have 8 columns
 
-@breakpoint('screen and (min-width: 64em)', $larger) {
+@include breakpoint('screen and (min-width: 64em)', $larger) {
     // Here we have 12 columns
 }
 ```
@@ -77,7 +77,7 @@ $larger: layout((columns: 6));
 
 // Here we have 10 columns
 
-@breakpoint('screen and (min-width: 64em)', $larger) {
+@include breakpoint('screen and (min-width: 64em)', $larger) {
     // Here we have 6 columns
 }
 ```
